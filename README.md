@@ -1,2 +1,5 @@
-# senrenbanka-importer-plugin
-千恋万花导入器（无H版）AstroBox 插件
+# 千恋万花导入器（无H版）
+
+AstroBox 插件：把千恋万花的干净 CG 图片推送到手环；带云存档（邮箱验证码登录，与 CGImporter 手机版同账号互通）。
+
+交流反馈 QQ群 590248751，群里有完整版。
